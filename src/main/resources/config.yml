@@ -1,0 +1,42 @@
+max-arenas: 3
+countdown-seconds: 5
+invite-expire-seconds: 60
+post-fight-kick-seconds: 90
+clear-radius-around-area: 45.0
+spawn-location:
+  enabled: false
+  world: world
+  x: 0.5
+  y: 80.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+blocked-commands-during-fight:
+  - tp
+  - tpa
+  - tpahere
+  - tpaccept
+  - tpyes
+  - tpno
+  - tpcancel
+  - tpaall
+  - call
+  - warp
+  - home
+  - spawn
+  - back
+  - ewarp
+  - etpa
+  - etpahere
+  - etpaccept
+  - rtp
+arenas:
+  1:
+    pos1: null
+    pos2: null
+  2:
+    pos1: null
+    pos2: null
+  3:
+    pos1: null
+    pos2: null

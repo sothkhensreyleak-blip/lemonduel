@@ -1,0 +1,16 @@
+name: Lemonduel
+version: 1.6.1
+main: com.example.lemonduel.LemonduelPlugin
+api-version: '1.21'
+description: Lemonduel 3-slot item duel plugin with message.yml, queue, tp lock, 90s screen countdown kick to spawn, and auto area item clear
+
+commands:
+  duel:
+    description: Lemonduel command (/duel invite, accept, deny, cancel, delete, setarea, setspawn, reload)
+    usage: /<command> <invite|accept|deny|cancel|delete|setarea|setspawn|reload>
+    aliases: [1v1, lemonduel]
+
+permissions:
+  lemonduel.admin:
+    description: Set areas, set spawn, and reload plugin
+    default: op
