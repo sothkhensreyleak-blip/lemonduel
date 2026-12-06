@@ -1,0 +1,192 @@
+# All messages, titles, actionbars, and sounds for Lemonduel (English small caps supported automatically)
+# Placeholders: {player}, {target}, {area}, {seconds}, {winner}, {loser}, {queue}
+
+messages:
+  no-permission: "&cno permission"
+  players-only: "&cplayers only"
+  admin-only: "&cadmin only"
+  no-permission-accept: "&cno permission to accept"
+  no-permission-deny: "&cno permission to deny"
+  reloaded: "&areloaded config and message.yml"
+  usage-setarea: "&eusage: /duel setarea <1|2|3> <pos1|pos2>"
+  area-must-be-1-to-3: "&carea must be 1, 2, or 3"
+  use-pos1-or-pos2: "&cuse pos1 or pos2"
+  saved-area: "&asaved area #{area} ({pos})"
+  saved-spawn: "&asaved duel kick spawn location"
+  usage-invite: "&eusage: /duel invite <player>"
+  usage-delete: "&eusage: /duel delete <player>"
+  player-not-found: "&cplayer not found: &e{player}"
+  cannot-duel-yourself: "&ccannot duel yourself"
+  player-busy: "&cplayer already in duel or queue"
+  target-has-pending-invite: "&ctarget already has pending invite"
+  invite-sent: "&asent item duel invite to &e{target}"
+  invite-received-line1: "&6&l[item duel] &e{player} &finvited you to item duel"
+  invite-received-line2: "&7type &a/duel accept {player} &7or &c/duel deny {player}"
+  no-valid-invite: "&cno valid invite"
+  no-invite-from: "&cno invite from &e{player}"
+  challenger-offline: "&cchallenger went offline"
+  queued-chat: "&e[queue] &fall 3 arenas are busy (queue #{queue}). please wait..."
+  no-invite-to-deny: "&cno invite to deny"
+  duel-denied-self: "&eduel denied"
+  duel-denied-other: "&c{player} denied your duel"
+  no-pending-invite-cancel: "&cno pending invite to cancel"
+  invite-cancelled-self: "&ainvite cancelled"
+  invite-cancelled-other: "&e{player} cancelled the duel invite"
+  deleted-success: "&adeleted duel or invite with &e{player}"
+  deleted-nothing: "&cnothing found to delete for &e{player}"
+  countdown-chat: "&6[area #{area}] &ftp in &e{seconds}s..."
+  fight-chat: "&a&lfight! &f1v1 item duel in area #{area} (no tp allowed)"
+  broadcast-win: "&6&l[item duel] &a{winner} &fdefeated &c{loser} &fin area #{area}!"
+  winner-pickup-chat: "&a&lvictory! &fyou have &e{seconds}s &fto pick up items before auto kick to spawn."
+  kick-warning-chat: "&e[area #{area}] &fkick to spawn in &c{seconds}s &f(collect items now)"
+  kicked-to-spawn-chat: "&6[item duel] &fkicked to spawn! area #{area} cleared"
+  queue-ready-chat: "&a[queue] &farea #{area} is now free! starting 5s countdown..."
+  blocked-tp-command: "&c[area #{area}] &fyou cannot use tp commands inside duel area!"
+  blocked-teleport: "&cteleport blocked during duel"
+
+help:
+  header: "&6=== lemonduel (3 arenas) ==="
+  invite: "&e/duel invite <player> &7- invite item duel"
+  accept: "&e/duel accept [player] &7- accept duel (5s tp or queue)"
+  deny: "&e/duel deny [player] &7- deny duel"
+  cancel: "&e/duel cancel &7- cancel your invite"
+  delete: "&e/duel delete <player> &7- delete invite or end duel"
+  setarea: "&b/duel setarea <1|2|3> <pos1|pos2> &7- set arena positions"
+  setspawn: "&b/duel setspawn &7- set spawn location for kick"
+  reload: "&b/duel reload &7- reload config and message.yml"
+
+# Live screen countdown while 90s post-fight timer runs before kick to spawn
+post-fight-screen-countdown:
+  enabled: true
+  # Actionbar shows every second (right above hotbar on player's screen)
+  actionbar: "&6&l[area #{area}] &fspawn tp in &e&l{seconds}s &7- &apick up items now!"
+  # Big screen title shown at start and on urgent final seconds
+  urgent-seconds: 10
+  urgent-title: "&c&l{seconds}s"
+  urgent-subtitle: "&fpick up items before tp to spawn!"
+  fade-in: 2
+  stay: 22
+  fade-out: 4
+
+titles:
+  invite:
+    enabled: true
+    title: "&6item duel"
+    subtitle: "&e{player} &finvited you"
+    fade-in: 10
+    stay: 45
+    fade-out: 10
+  queued:
+    enabled: true
+    title: "&equeued"
+    subtitle: "&fwaiting for free arena #{queue}"
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+  countdown:
+    enabled: true
+    title: "&e{seconds}"
+    subtitle: "&fpreparing area #{area}"
+    fade-in: 5
+    stay: 18
+    fade-out: 5
+  fight:
+    enabled: true
+    title: "&c&lfight!"
+    subtitle: "&ewinner takes items"
+    fade-in: 5
+    stay: 25
+    fade-out: 10
+  win:
+    enabled: true
+    title: "&ayou won!"
+    subtitle: "&epick up items ({seconds}s)"
+    fade-in: 10
+    stay: 45
+    fade-out: 15
+  kick:
+    enabled: true
+    title: "&6kicked to spawn"
+    subtitle: "&farea #{area} items cleared"
+    fade-in: 10
+    stay: 35
+    fade-out: 10
+  queue-ready:
+    enabled: true
+    title: "&aarena ready"
+    subtitle: "&farea #{area} starting soon"
+    fade-in: 10
+    stay: 35
+    fade-out: 10
+
+sounds:
+  setarea:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 1.0
+    pitch: 1.2
+  setspawn:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 1.0
+    pitch: 1.2
+  invite-sent:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 1.0
+    pitch: 1.0
+  invite-received:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 1.0
+    pitch: 1.3
+  queued:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BASS
+    volume: 0.9
+    pitch: 0.9
+  deny-self:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 1.0
+    pitch: 1.0
+  deny-other:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 1.0
+    pitch: 0.9
+  countdown:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_HAT
+    volume: 0.9
+    pitch: 1.2
+  fight:
+    enabled: true
+    sound: ENTITY_ENDER_DRAGON_GROWL
+    volume: 0.7
+    pitch: 1.1
+  win:
+    enabled: true
+    sound: UI_TOAST_CHALLENGE_COMPLETE
+    volume: 1.0
+    pitch: 1.0
+  kick-warning:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 0.8
+    pitch: 0.9
+  kick-to-spawn:
+    enabled: true
+    sound: ENTITY_ENDERMAN_TELEPORT
+    volume: 0.9
+    pitch: 1.0
+  queue-ready:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 1.0
+    pitch: 1.5
+  blocked-tp:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 0.9
+    pitch: 1.0
